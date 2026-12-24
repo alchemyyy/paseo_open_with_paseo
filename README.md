@@ -4,7 +4,7 @@ Paseo plugin that adds "Open with Paseo" to the Windows Explorer folder context 
 
 ## Install
 
-Requires [Paseo](https://paseo.sh) 0.13.0 or later on Windows with plugins turned on (Settings > Plugins > Enable plugins).
+Requires [Paseo](https://paseo.sh) 0.22.4 or later on Windows with plugins turned on (Settings > Plugins > Enable plugins).
 
 ```sh
 paseo plugin install https://github.com/alchemyyy/paseo_open_with_paseo
